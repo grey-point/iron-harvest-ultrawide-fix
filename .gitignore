@@ -1,0 +1,11 @@
+# Never commit game assets or local output
+*.mp4
+*.mp4.bak
+*.srt
+*.mkv
+*.avi
+*.mov
+*.zip
+Backups/
+*.log
+*.tmp
